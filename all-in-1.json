@@ -6,7 +6,7 @@
   "latest_version_code": 60,
   "latest_version_name": "5.7.0",
   "force_update": false,
-  "update_apk_url": "https://github.com/Soe347/slh-app-control/releases/latest/download/All_in_1.apk",
+  "update_apk_url": "https:\/\/github.com\/Soe347\/slh-app-control\/releases\/latest\/download\/All_in_1.apk",
   "payment_notice": "All in 1 အသုံးပြုခွင့် ဝယ်ယူရန် KBZPay (09427207157) သို့ ငွေလွှဲပြီး သင့်ဖုန်း၏ Device ID ကို ပို့ပေးပါခင်ဗျာ။",
   "allowed_devices": {
     "SLH-123456": "2027-12-31",
