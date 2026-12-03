@@ -11,5 +11,7 @@
   "allowed_devices": {
     "SLH-123456": "2027-12-31",
     "SLH-999888": "LIFETIME"
-  }
+  },
+  "app_active": true,
+  "notice": ""
 }
